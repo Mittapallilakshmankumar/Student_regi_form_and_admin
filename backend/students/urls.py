@@ -10,4 +10,6 @@ urlpatterns = [
     path("additional/", AdditionalInfoView.as_view()),
     path("admin/students/", AdminStudentsView.as_view()),
 
+    path("dashboard/", DashboardStatsView.as_view()),
+
 ]
