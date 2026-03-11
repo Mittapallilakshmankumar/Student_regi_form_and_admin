@@ -6,6 +6,7 @@ from .models import Student, AcademicInfo, CourseInterest, FuturePlans, Addition
 
 # 1️⃣ Personal Info
 class StudentSerializer(serializers.ModelSerializer):
+    email = serializers.EmailField(required=False, allow_null=True, allow_blank=True)
     class Meta:
         model = Student
         fields = "__all__"
